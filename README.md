@@ -32,6 +32,15 @@
 > [!IMPORTANT]
 > 🇮🇳 **Readers in India:** on Amazon.in the book is available **only as a Kindle e-book**. [Buy the Kindle edition on Amazon.in](https://www.amazon.in/dp/B0HHYGW3KS).
 
+### 📗 Also by the author: *Molecules, Data and Python: Your First Steps in Chemistry Coding* (paperback)
+
+| Country | Store |
+|---|---|
+| 🌍 Worldwide | [Notion Press store](https://notionpress.com/in/read/molecules-data-and-python-your-first-steps-in-chemistry-coding) |
+| 🇮🇳 India | [Amazon.in](https://www.amazon.in/dp/B0HS8R4JBP) · [Flipkart](https://www.flipkart.com/molecules-data-python/p/itme3f54b5a19e37?pid=9798909113266) |
+| 🇺🇸 United States | [Amazon.com](https://www.amazon.com/dp/B0HS8R4JBP) |
+| 🇬🇧 United Kingdom | [Amazon.co.uk](https://www.amazon.co.uk/dp/B0HS8R4JBP) |
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24583664.svg)](https://doi.org/10.5281/zenodo.24583664)
 [![Book](https://img.shields.io/badge/read-online-6c4ad6)](https://bahadursk.github.io/molecules-data-python)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)

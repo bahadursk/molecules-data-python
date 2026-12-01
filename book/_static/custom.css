@@ -43,3 +43,9 @@ html[data-theme="dark"] .buy-book-india { background: #33271a; }
 html[data-theme="dark"] .india-flag { color: #ffb366; }
 html[data-theme="dark"] .india-note { color: #f0d9b8; }
 @media print { .buy-book { display: none; } }
+.buy-book-other { margin-top: 1em; padding-top: 0.9em; border-top: 2px solid rgba(108, 74, 214, 0.25); }
+.other-head { font-weight: 700; font-size: 1.1em; color: #1d7a4a; }
+.other-lead { margin: 0.2em 0 0.6em; }
+.buy-np { background: #1d7a4a; }
+.buy-fk { background: #2874f0; }
+html[data-theme="dark"] .other-head { color: #7fd6a4; }
