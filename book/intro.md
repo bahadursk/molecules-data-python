@@ -1,26 +1,33 @@
 # Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science
 
-<div class="buy-book">
-  <div class="buy-book-head">📚 Buy the book · now on Amazon</div>
-  <p class="buy-book-lead">This book is free to read online. If you prefer a printed copy or an e-book, <em>Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science</em> is available on Amazon.</p>
-  <div class="buy-book-buttons">
-    <a class="buy-btn buy-kindle" href="https://www.amazon.com/dp/B0HHYGW3KS" target="_blank" rel="noopener">📱 Kindle e-book<br><small>Amazon.com · ASIN B0HHYGW3KS</small></a>
-    <a class="buy-btn buy-paperback" href="https://www.amazon.com/dp/B0HTCFHF41" target="_blank" rel="noopener">📖 Paperback<br><small>Amazon.com · ISBN 979-8146679730</small></a>
-  </div>
-  <div class="buy-book-india">
-    <span class="india-flag">🇮🇳 Readers in India</span>
-    <a class="buy-btn buy-india" href="https://www.amazon.in/dp/B0HHYGW3KS" target="_blank" rel="noopener">Buy the Kindle edition on Amazon.in</a>
-    <p class="india-note">On Amazon India the book is available <strong>only as a Kindle e-book</strong>. The paperback is not sold on Amazon.in.</p>
-  </div>
-  <div class="buy-book-other">
-    <div class="other-head">📗 Also by Dr. Bahadur Sk: <em>Molecules, Data and Python: Your First Steps in Chemistry Coding</em> (paperback)</div>
-    <p class="other-lead">A gentle first book on chemistry coding, available worldwide:</p>
-    <div class="buy-book-buttons">
-      <a class="buy-btn buy-np" href="https://notionpress.com/in/read/molecules-data-and-python-your-first-steps-in-chemistry-coding" target="_blank" rel="noopener">Notion Press store</a>
-      <a class="buy-btn buy-india" href="https://www.amazon.in/dp/B0HS8R4JBP" target="_blank" rel="noopener">🇮🇳 Amazon.in</a>
-      <a class="buy-btn buy-fk" href="https://www.flipkart.com/molecules-data-python/p/itme3f54b5a19e37?pid=9798909113266" target="_blank" rel="noopener">🇮🇳 Flipkart</a>
-      <a class="buy-btn buy-kindle" href="https://www.amazon.com/dp/B0HS8R4JBP" target="_blank" rel="noopener">🇺🇸 Amazon.com</a>
-      <a class="buy-btn buy-paperback" href="https://www.amazon.co.uk/dp/B0HS8R4JBP" target="_blank" rel="noopener">🇬🇧 Amazon.co.uk</a>
+<div class="buy-books">
+  <div class="buy-books-title">📚 Buy the books by Dr. Bahadur Sk</div>
+  <div class="buy-books-grid">
+    <div class="buy-book">
+      <div class="buy-book-tag">Book 1 · Kindle &amp; Paperback</div>
+      <div class="buy-book-head">Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science</div>
+      <p class="buy-book-lead">The printed and Kindle edition of this website.</p>
+      <div class="buy-book-buttons">
+        <a class="buy-btn buy-kindle" href="https://www.amazon.com/dp/B0HHYGW3KS" target="_blank" rel="noopener">📱 Kindle<br><small>Amazon.com</small></a>
+        <a class="buy-btn buy-paperback" href="https://www.amazon.com/dp/B0HTCFHF41" target="_blank" rel="noopener">📖 Paperback<br><small>Amazon.com · ISBN 979-8146679730</small></a>
+      </div>
+      <div class="buy-book-india">
+        <span class="india-flag">🇮🇳 Readers in India</span>
+        <a class="buy-btn buy-india" href="https://www.amazon.in/dp/B0HHYGW3KS" target="_blank" rel="noopener">Buy the Kindle edition on Amazon.in</a>
+        <p class="india-note">On Amazon India this book is available <strong>only as a Kindle e-book</strong>. The paperback is not sold on Amazon.in.</p>
+      </div>
+    </div>
+    <div class="buy-book buy-book-2">
+      <div class="buy-book-tag">Book 2 · Paperback</div>
+      <div class="buy-book-head">Molecules, Data and Python: Your First Steps in Chemistry Coding</div>
+      <p class="buy-book-lead">A gentle first book on chemistry coding, available in several countries.</p>
+      <div class="buy-book-buttons">
+        <a class="buy-btn buy-np" href="https://notionpress.com/in/read/molecules-data-and-python-your-first-steps-in-chemistry-coding" target="_blank" rel="noopener">📗 Notion Press<br><small>Worldwide</small></a>
+        <a class="buy-btn buy-india" href="https://www.amazon.in/dp/B0HS8R4JBP" target="_blank" rel="noopener">🇮🇳 Amazon.in<br><small>India</small></a>
+        <a class="buy-btn buy-fk" href="https://www.flipkart.com/molecules-data-python/p/itme3f54b5a19e37?pid=9798909113266" target="_blank" rel="noopener">🇮🇳 Flipkart<br><small>India</small></a>
+        <a class="buy-btn buy-kindle" href="https://www.amazon.com/dp/B0HS8R4JBP" target="_blank" rel="noopener">🇺🇸 Amazon.com<br><small>United States</small></a>
+        <a class="buy-btn buy-paperback" href="https://www.amazon.co.uk/dp/B0HS8R4JBP" target="_blank" rel="noopener">🇬🇧 Amazon.co.uk<br><small>United Kingdom</small></a>
+      </div>
     </div>
   </div>
 </div>

@@ -13,9 +13,11 @@
 > [!TIP]
 > **Start reading here: [https://bahadursk.github.io/molecules-data-python/intro.html](https://bahadursk.github.io/molecules-data-python/intro.html)**. Every chapter runs in your browser with one click (Colab or Binder), no installation needed.
 
-## 📚 Buy the book on Amazon
+## 📚 Buy the books
 
-**Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science** is free to read online and also available on Amazon:
+### Book 1: *Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science* (Kindle and paperback)
+
+The printed and Kindle edition of this website.
 
 <p align="center">
   <a href="https://www.amazon.com/dp/B0HHYGW3KS"><img src="https://img.shields.io/badge/Kindle-Amazon.com-0f9d8a?style=for-the-badge&logo=amazon" alt="Kindle on Amazon.com"></a>
@@ -30,9 +32,11 @@
 | Kindle e-book | 🇮🇳 Amazon.in | [amazon.in/dp/B0HHYGW3KS](https://www.amazon.in/dp/B0HHYGW3KS) |
 
 > [!IMPORTANT]
-> 🇮🇳 **Readers in India:** on Amazon.in the book is available **only as a Kindle e-book**. [Buy the Kindle edition on Amazon.in](https://www.amazon.in/dp/B0HHYGW3KS).
+> 🇮🇳 **Readers in India:** on Amazon.in this book is available **only as a Kindle e-book**. [Buy the Kindle edition on Amazon.in](https://www.amazon.in/dp/B0HHYGW3KS).
 
-### 📗 Also by the author: *Molecules, Data and Python: Your First Steps in Chemistry Coding* (paperback)
+### Book 2: *Molecules, Data and Python: Your First Steps in Chemistry Coding* (paperback)
+
+A gentle first book on chemistry coding, available in several countries.
 
 | Country | Store |
 |---|---|
