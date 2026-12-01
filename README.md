@@ -13,6 +13,25 @@
 > [!TIP]
 > **Start reading here: [https://bahadursk.github.io/molecules-data-python/intro.html](https://bahadursk.github.io/molecules-data-python/intro.html)**. Every chapter runs in your browser with one click (Colab or Binder), no installation needed.
 
+## 📚 Buy the book on Amazon
+
+**Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science** is free to read online and also available on Amazon:
+
+<p align="center">
+  <a href="https://www.amazon.com/dp/B0HHYGW3KS"><img src="https://img.shields.io/badge/Kindle-Amazon.com-0f9d8a?style=for-the-badge&logo=amazon" alt="Kindle on Amazon.com"></a>
+  <a href="https://www.amazon.com/dp/B0HTCFHF41"><img src="https://img.shields.io/badge/Paperback-Amazon.com-6c4ad6?style=for-the-badge&logo=amazon" alt="Paperback on Amazon.com"></a>
+  <a href="https://www.amazon.in/dp/B0HHYGW3KS"><img src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B3%20Kindle-Amazon.in-ff9933?style=for-the-badge&logo=amazon" alt="Kindle on Amazon.in"></a>
+</p>
+
+| Format | Store | Link |
+|---|---|---|
+| Kindle e-book | Amazon.com | [amazon.com/dp/B0HHYGW3KS](https://www.amazon.com/dp/B0HHYGW3KS) |
+| Paperback (ISBN 979-8146679730) | Amazon.com | [amazon.com/dp/B0HTCFHF41](https://www.amazon.com/dp/B0HTCFHF41) |
+| Kindle e-book | 🇮🇳 Amazon.in | [amazon.in/dp/B0HHYGW3KS](https://www.amazon.in/dp/B0HHYGW3KS) |
+
+> [!IMPORTANT]
+> 🇮🇳 **Readers in India:** on Amazon.in the book is available **only as a Kindle e-book**. [Buy the Kindle edition on Amazon.in](https://www.amazon.in/dp/B0HHYGW3KS).
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24583664.svg)](https://doi.org/10.5281/zenodo.24583664)
 [![Book](https://img.shields.io/badge/read-online-6c4ad6)](https://bahadursk.github.io/molecules-data-python)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)

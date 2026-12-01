@@ -1,5 +1,19 @@
 # Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science
 
+<div class="buy-book">
+  <div class="buy-book-head">📚 Buy the book · now on Amazon</div>
+  <p class="buy-book-lead">This book is free to read online. If you prefer a printed copy or an e-book, <em>Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science</em> is available on Amazon.</p>
+  <div class="buy-book-buttons">
+    <a class="buy-btn buy-kindle" href="https://www.amazon.com/dp/B0HHYGW3KS" target="_blank" rel="noopener">📱 Kindle e-book<br><small>Amazon.com · ASIN B0HHYGW3KS</small></a>
+    <a class="buy-btn buy-paperback" href="https://www.amazon.com/dp/B0HTCFHF41" target="_blank" rel="noopener">📖 Paperback<br><small>Amazon.com · ISBN 979-8146679730</small></a>
+  </div>
+  <div class="buy-book-india">
+    <span class="india-flag">🇮🇳 Readers in India</span>
+    <a class="buy-btn buy-india" href="https://www.amazon.in/dp/B0HHYGW3KS" target="_blank" rel="noopener">Buy the Kindle edition on Amazon.in</a>
+    <p class="india-note">On Amazon India the book is available <strong>only as a Kindle e-book</strong>. The paperback is not sold on Amazon.in.</p>
+  </div>
+</div>
+
 ```{image} _static/library_table.png
 :alt: "Periodic Table of Python for Chemists: coloured tiles for every library and method used in the book, such as NumPy, pandas, Matplotlib, RDKit, SciPy, scikit-learn and PyTorch, each labelled with the chapter that introduces it"
 :width: 100%
