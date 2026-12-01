@@ -59,3 +59,18 @@ html[data-theme="dark"] .india-note { color: #f0d9b8; }
 html[data-theme="dark"] .buy-books-title { color: #b9a6f5; }
 html[data-theme="dark"] .buy-book-2 { background: linear-gradient(135deg, #17291f 0%, #1a2330 100%); }
 html[data-theme="dark"] .buy-book-2 .buy-book-head { color: #7fd6a4; }
+.buy-books-grid { grid-template-columns: 1fr; }
+.buy-stores { margin-top: 0.9em; }
+.buy-stores summary { cursor: pointer; font-weight: 700; color: var(--mdp-violet); }
+.stores { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.4em; margin-top: 0.5em; }
+.store { display: flex; justify-content: space-between; align-items: center; gap: 0.4em; padding: 0.35em 0.6em;
+  background: rgba(255, 255, 255, 0.75); border: 1px solid rgba(108, 74, 214, 0.25); border-radius: 8px; }
+.store small { color: #777; font-size: 0.78em; }
+.st-links { display: flex; gap: 0.3em; flex-shrink: 0; }
+.st-links a { font-size: 0.8em; font-weight: 700; color: #fff !important; text-decoration: none !important; padding: 0.15em 0.5em; border-radius: 6px; }
+.st-k { background: var(--mdp-teal); }
+.st-p { background: var(--mdp-violet); }
+.store-in { background: #fff3e0; border: 2px solid #ff9933; }
+html[data-theme="dark"] .store { background: rgba(255, 255, 255, 0.06); }
+html[data-theme="dark"] .store small { color: #aaa; }
+html[data-theme="dark"] .store-in { background: #33271a; }

@@ -25,11 +25,23 @@ The printed and Kindle edition of this website.
   <a href="https://www.amazon.in/dp/B0HHYGW3KS"><img src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B3%20Kindle-Amazon.in-ff9933?style=for-the-badge&logo=amazon" alt="Kindle on Amazon.in"></a>
 </p>
 
-| Format | Store | Link |
+| Country | Kindle | Paperback |
 |---|---|---|
-| Kindle e-book | Amazon.com | [amazon.com/dp/B0HHYGW3KS](https://www.amazon.com/dp/B0HHYGW3KS) |
-| Paperback (ISBN 979-8146679730) | Amazon.com | [amazon.com/dp/B0HTCFHF41](https://www.amazon.com/dp/B0HTCFHF41) |
-| Kindle e-book | 🇮🇳 Amazon.in | [amazon.in/dp/B0HHYGW3KS](https://www.amazon.in/dp/B0HHYGW3KS) |
+| 🇺🇸 United States (amazon.com) | [Kindle](https://www.amazon.com/dp/B0HHYGW3KS) | [Paperback](https://www.amazon.com/dp/B0HTCFHF41) |
+| 🇬🇧 United Kingdom (amazon.co.uk) | [Kindle](https://www.amazon.co.uk/dp/B0HHYGW3KS) | [Paperback](https://www.amazon.co.uk/dp/B0HTCFHF41) |
+| 🇩🇪 Germany (amazon.de) | [Kindle](https://www.amazon.de/dp/B0HHYGW3KS) | [Paperback](https://www.amazon.de/dp/B0HTCFHF41) |
+| 🇫🇷 France (amazon.fr) | [Kindle](https://www.amazon.fr/dp/B0HHYGW3KS) | [Paperback](https://www.amazon.fr/dp/B0HTCFHF41) |
+| 🇪🇸 Spain (amazon.es) | [Kindle](https://www.amazon.es/dp/B0HHYGW3KS) | [Paperback](https://www.amazon.es/dp/B0HTCFHF41) |
+| 🇮🇹 Italy (amazon.it) | [Kindle](https://www.amazon.it/dp/B0HHYGW3KS) | [Paperback](https://www.amazon.it/dp/B0HTCFHF41) |
+| 🇳🇱 Netherlands (amazon.nl) | [Kindle](https://www.amazon.nl/dp/B0HHYGW3KS) | [Paperback](https://www.amazon.nl/dp/B0HTCFHF41) |
+| 🇵🇱 Poland (amazon.pl) | — | [Paperback](https://www.amazon.pl/dp/B0HTCFHF41) |
+| 🇸🇪 Sweden (amazon.se) | — | [Paperback](https://www.amazon.se/dp/B0HTCFHF41) |
+| 🇯🇵 Japan (amazon.co.jp) | [Kindle](https://www.amazon.co.jp/dp/B0HHYGW3KS) | [Paperback](https://www.amazon.co.jp/dp/B0HTCFHF41) |
+| 🇨🇦 Canada (amazon.ca) | [Kindle](https://www.amazon.ca/dp/B0HHYGW3KS) | [Paperback](https://www.amazon.ca/dp/B0HTCFHF41) |
+| 🇦🇺 Australia (amazon.com.au) | [Kindle](https://www.amazon.com.au/dp/B0HHYGW3KS) | [Paperback](https://www.amazon.com.au/dp/B0HTCFHF41) |
+| 🇧🇷 Brazil (amazon.com.br) | [Kindle](https://www.amazon.com.br/dp/B0HHYGW3KS) | — |
+| 🇲🇽 Mexico (amazon.com.mx) | [Kindle](https://www.amazon.com.mx/dp/B0HHYGW3KS) | — |
+| **🇮🇳 India** (amazon.in) | [Kindle](https://www.amazon.in/dp/B0HHYGW3KS) | — |
 
 > [!IMPORTANT]
 > 🇮🇳 **Readers in India:** on Amazon.in this book is available **only as a Kindle e-book**. [Buy the Kindle edition on Amazon.in](https://www.amazon.in/dp/B0HHYGW3KS).
