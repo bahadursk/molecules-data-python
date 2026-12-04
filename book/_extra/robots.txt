@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bahadursk.github.io/molecules-data-python/sitemap.xml

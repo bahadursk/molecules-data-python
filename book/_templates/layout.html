@@ -1,0 +1,9 @@
+{%- extends "!layout.html" %}
+{#- Shorter, keyword-first page titles for search results (set in _ext/seo_tags.py). #}
+{%- block htmltitle %}
+  {%- if seo_title %}
+    <title>{{ seo_title|e }}</title>
+  {%- else %}
+    <title>{{ title|striptags|e }}{{ titlesuffix }}</title>
+  {%- endif %}
+{%- endblock %}

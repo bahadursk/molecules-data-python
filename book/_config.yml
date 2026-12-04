@@ -24,6 +24,7 @@ repository:
   branch: main
 
 html:
+  baseurl: https://bahadursk.github.io/molecules-data-python/
   use_issues_button: true
   use_repository_button: true
   use_edit_page_button: true
@@ -42,7 +43,15 @@ bibtex_bibfiles:
   - references.bib
 
 sphinx:
+  local_extensions:
+    seo_tags: _ext
   config:
+    # Search engines: paste the codes from Google Search Console and
+    # Bing Webmaster Tools here (just the content="..." value).
+    seo_google_site_verification: ""
+    seo_bing_site_verification: ""
+    html_extra_path: ["_extra"]
+    templates_path: ["_templates"]
     bibtex_reference_style: author_year
     suppress_warnings: ["mystnb.unknown_mime_type"]
     html_css_files: ["custom.css"]
