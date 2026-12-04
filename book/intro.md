@@ -59,7 +59,7 @@
 
 ## An interactive introduction to Python, cheminformatics and machine learning for chemists
 
-*Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science* teaches programming the way chemists actually use it: to calculate, to plot, to draw and search molecules, to simulate, and to learn from data. It starts at the very beginning (your first line of Python is a molar mass) and ends at the research frontier, with machine learning for drug discovery, catalysis, spectroscopy, batteries, polymers and materials, and with AI-driven discovery, sensing, imaging and prediction.
+*Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science* teaches programming the way chemists actually use it: to calculate, to plot, to draw and search molecules, to simulate, and to learn from data. It is a free, hands-on guide to **coding for chemistry** and to **Python for science and research**, written for chemists, materials scientists and anyone who works with molecular data. It starts at the very beginning (your first line of Python is a molar mass) and ends at the research frontier, with machine learning for drug discovery, catalysis, spectroscopy, batteries, polymers and materials, and with AI-driven discovery, sensing, imaging and prediction.
 
 Every chapter is a Jupyter notebook. You can read it here, or press the 🚀 **launch** button at the top of any chapter to open it in **Google Colab** or **Binder** and run, edit and break the code yourself, with nothing to install. The ⬇️ **download** button gives you the notebook to run on your own computer.
 
