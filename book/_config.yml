@@ -48,7 +48,7 @@ sphinx:
   config:
     # Search engines: paste the codes from Google Search Console and
     # Bing Webmaster Tools here (just the content="..." value).
-    seo_google_site_verification: ""
+    seo_google_site_verification: "tIw9a-MLYncc7SsSjKChJPr4dVYmffb4cz_rZyPQYyw"
     seo_bing_site_verification: ""
     html_extra_path: ["_extra"]
     templates_path: ["_templates"]
