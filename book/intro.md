@@ -1,57 +1,5 @@
 # Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science
 
-<div class="buy-books">
-  <div class="buy-books-title">📚 Buy the books by Dr. Bahadur Sk</div>
-  <div class="buy-books-grid">
-    <div class="buy-book">
-      <div class="buy-book-tag">Book 1 · Kindle &amp; Paperback</div>
-      <div class="buy-book-head">Coding Molecules: Python, Data Science and AI for Chemistry and Materials Science</div>
-      <p class="buy-book-lead">The printed and Kindle edition of this website.</p>
-      <div class="buy-book-buttons">
-        <a class="buy-btn buy-kindle" href="https://www.amazon.com/dp/B0HHYGW3KS" target="_blank" rel="noopener">📱 Kindle<br><small>Amazon.com (USA)</small></a>
-        <a class="buy-btn buy-paperback" href="https://www.amazon.com/dp/B0HTCFHF41" target="_blank" rel="noopener">📖 Paperback<br><small>Amazon.com · ISBN 979-8146679730</small></a>
-      </div>
-      <details class="buy-stores" open>
-        <summary>🌍 Buy in your country (15 Amazon stores)</summary>
-        <div class="stores">
-          <div class="store"><span class="st-name">🇺🇸 United States <small>amazon.com</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.com/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a> <a class="st-p" href="https://www.amazon.com/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇬🇧 United Kingdom <small>amazon.co.uk</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.co.uk/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a> <a class="st-p" href="https://www.amazon.co.uk/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇩🇪 Germany <small>amazon.de</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.de/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a> <a class="st-p" href="https://www.amazon.de/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇫🇷 France <small>amazon.fr</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.fr/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a> <a class="st-p" href="https://www.amazon.fr/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇪🇸 Spain <small>amazon.es</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.es/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a> <a class="st-p" href="https://www.amazon.es/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇮🇹 Italy <small>amazon.it</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.it/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a> <a class="st-p" href="https://www.amazon.it/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇳🇱 Netherlands <small>amazon.nl</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.nl/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a> <a class="st-p" href="https://www.amazon.nl/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇵🇱 Poland <small>amazon.pl</small></span><span class="st-links"><a class="st-p" href="https://www.amazon.pl/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇸🇪 Sweden <small>amazon.se</small></span><span class="st-links"><a class="st-p" href="https://www.amazon.se/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇯🇵 Japan <small>amazon.co.jp</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.co.jp/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a> <a class="st-p" href="https://www.amazon.co.jp/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇨🇦 Canada <small>amazon.ca</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.ca/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a> <a class="st-p" href="https://www.amazon.ca/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇦🇺 Australia <small>amazon.com.au</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.com.au/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a> <a class="st-p" href="https://www.amazon.com.au/dp/B0HTCFHF41" target="_blank" rel="noopener">Paperback</a></span></div>
-          <div class="store"><span class="st-name">🇧🇷 Brazil <small>amazon.com.br</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.com.br/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a></span></div>
-          <div class="store"><span class="st-name">🇲🇽 Mexico <small>amazon.com.mx</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.com.mx/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a></span></div>
-          <div class="store store-in"><span class="st-name">🇮🇳 India <small>amazon.in</small></span><span class="st-links"><a class="st-k" href="https://www.amazon.in/dp/B0HHYGW3KS" target="_blank" rel="noopener">Kindle</a></span></div>
-        </div>
-      </details>
-      <div class="buy-book-india">
-        <span class="india-flag">🇮🇳 Readers in India</span>
-        <a class="buy-btn buy-india" href="https://www.amazon.in/dp/B0HHYGW3KS" target="_blank" rel="noopener">Buy the Kindle edition on Amazon.in</a>
-        <p class="india-note">On Amazon India this book is available <strong>only as a Kindle e-book</strong>. The paperback is not sold on Amazon.in.</p>
-      </div>
-    </div>
-    <div class="buy-book buy-book-2">
-      <div class="buy-book-tag">Book 2 · Paperback</div>
-      <div class="buy-book-head">Molecules, Data and Python: Your First Steps in Chemistry Coding</div>
-      <p class="buy-book-lead">A gentle first book on chemistry coding, available in several countries.</p>
-      <div class="buy-book-buttons">
-        <a class="buy-btn buy-np" href="https://notionpress.com/in/read/molecules-data-and-python-your-first-steps-in-chemistry-coding" target="_blank" rel="noopener">📗 Notion Press<br><small>Worldwide</small></a>
-        <a class="buy-btn buy-india" href="https://www.amazon.in/dp/B0HS8R4JBP" target="_blank" rel="noopener">🇮🇳 Amazon.in<br><small>India</small></a>
-        <a class="buy-btn buy-fk" href="https://www.flipkart.com/molecules-data-python/p/itme3f54b5a19e37?pid=9798909113266" target="_blank" rel="noopener">🇮🇳 Flipkart<br><small>India</small></a>
-        <a class="buy-btn buy-kindle" href="https://www.amazon.com/dp/B0HS8R4JBP" target="_blank" rel="noopener">🇺🇸 Amazon.com<br><small>United States</small></a>
-        <a class="buy-btn buy-paperback" href="https://www.amazon.co.uk/dp/B0HS8R4JBP" target="_blank" rel="noopener">🇬🇧 Amazon.co.uk<br><small>United Kingdom</small></a>
-      </div>
-    </div>
-  </div>
-</div>
-
 ```{image} _static/library_table.png
 :alt: "Periodic Table of Python for Chemists: coloured tiles for every library and method used in the book, such as NumPy, pandas, Matplotlib, RDKit, SciPy, scikit-learn and PyTorch, each labelled with the chapter that introduces it"
 :width: 100%
